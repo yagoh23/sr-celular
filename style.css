@@ -1,0 +1,213 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(177deg, rgba(24, 51, 130, 1) 0%, rgba(93, 111, 166, 1) 80%, rgba(24, 51, 130, 1) 100%);
+}
+
+/* Global */
+section {
+    padding: 3rem 1.5rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    font-size: 2rem;
+    color: #fff;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+h2 span {
+    color: rgb(226, 242, 5);
+}
+
+/* HEADER ------------------------ */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(24, 51, 130, 0.9);
+    z-index: 999;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.header img {
+    width: 80px;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.menu a:hover {
+    color: rgb(226, 242, 5);
+    font-size:1.1rem;
+    transition: 0.3s;
+}
+
+/* MAIN ------------------------ */
+
+.container {
+    padding-top: 100px;
+}
+
+.content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    color: #fff;
+    flex-wrap: wrap;
+}
+
+.content-image img {
+    width: 300px;
+    max-width: 100%;
+}
+
+.content-text {
+    max-width: 600px;
+    padding: 20px;
+    text-align: justify;
+}
+
+/* SERVIÇOS ------------------------ */
+
+.service {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.service-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.service-content img {
+    width: 80px;
+}
+
+/* CONTATO ------------------------ */
+
+.contact {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    color: #fff;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.contact-image img {
+    width: 450px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.contact-text {
+    max-width: 500px;
+}
+
+.btn-contact {
+    width: 100%;
+    padding: 20px;
+    border-radius: 0px 30px 0px 30px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    border: none;
+    margin-top: 20px;
+     background-color: rgb(226, 242, 5);
+}
+
+.btn-contact:hover {
+    opacity:0.7;
+}
+
+/* MAPA */
+.map {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* BOTÃO WHATSAPP */
+.wpp-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+.wpp {
+    width: 70px;
+}
+
+/* RESPONSIVIDADE --------------------- */
+
+@media (max-width: 900px) {
+    .menu {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 720px) {
+    .header-content {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .content {
+        text-align: center;
+    }
+
+    .contact {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .menu a {
+        font-size: 0.9rem;
+    }
+
+    .btn-contact {
+        font-size: 1rem;
+        padding: 15px;
+    }
+}
+
+iframe {
+    margin-top: 2rem;
+}
